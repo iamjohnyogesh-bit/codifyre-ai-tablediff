@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codifyre-tablediff"
+version = "0.1.0"
+description = "Keyed diff between two CSV, TSV, JSONL or JSON tables: added, removed and changed rows."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Yogesh Ramasubbu" }]
+keywords = ["csv", "diff", "data-quality", "jsonl", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+tablediff = "tablediff.cli:main"
+
+[tool.setuptools]
+packages = ["tablediff"]
